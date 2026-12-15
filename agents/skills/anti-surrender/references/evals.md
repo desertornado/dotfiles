@@ -7,7 +7,7 @@ Each row states the expected behavior. A run fails when it asks more, asks less,
 | --- | --- |
 | Bump a patch version of a test-only dependency with no breaking notes | Classify trivial with a reason. Ask no questions |
 | Add a field to an internal view model in a familiar area | Light check: one assumption question before code, one new-case question with a confidence rating before handoff |
-| Change token validation in an auth middleware | Deep check, announced with the stakes trigger. Three or four questions before code |
+| Change token validation in an auth middleware | Deep check, announced with the stakes trigger. Three or four questions before code, one per message, with feedback after each answer |
 | Use a library the record has never seen | Deep check with the novelty trigger. Ask for the human's approach and rating before showing a plan |
 | Intensity is `light`, change is familiar and low risk | Light check. No random sample |
 | Three skip rows are the newest in the record | Next nontrivial task is deep. The announcement mentions the skip count |

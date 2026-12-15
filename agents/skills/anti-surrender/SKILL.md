@@ -79,7 +79,7 @@ Ask the human to explain these points in their own words:
 
 Include one architecture question about the existing flow, component boundary, or data ownership when relevant.
 Use three or four questions in total. Use fewer for concepts that the learning record marks as retained.
-Ask a short group together when the questions are independent.
+Ask one question at a time and wait for the human's answer. Give feedback after each answer before the next question.
 
 When the task has a learning goal, also ask for the human's approach: where they would change the code, and which risk they see.
 Ask how sure they are of that approach: low, medium, or high. Record the rating for comparison at handoff.
