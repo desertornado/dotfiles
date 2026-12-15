@@ -48,8 +48,9 @@ No cited study validates this complete code-change workflow or its question coun
   The accessible text does not provide full methods or effect estimates.
 - [Kazemitabaar and colleagues, Cognitive Engagement Techniques with AI-Generated Code](https://arxiv.org/abs/2410.08922).
   Two studies with students (N=82, then N=42) compared seven engagement techniques.
-  Lead-and-Reveal, where learners state each step before seeing its code, improved transfer without AI and aligned perceived with actual ability.
-  Basis for lead-and-reveal in deep checks.
+  No technique beat the baseline on transfer without AI after correction for multiple tests; Lead-and-Reveal came closest in study 1 (p = .058).
+  In study 2, Lead-and-Reveal, where learners state each step before seeing its code, aligned perceived with actual ability without more task load.
+  Basis for lead-and-reveal in deep checks, mainly for calibration.
 - [Ghosh, Sarkar, Lindley, and Poelitz, Cognitive Forcing Functions for Execution Plans](https://arxiv.org/abs/2601.18033).
   Asking about a plan's assumptions reduced overreliance most, without added cognitive load. The domain is AI-assisted writing.
   Basis for the assumption question in the light check.
