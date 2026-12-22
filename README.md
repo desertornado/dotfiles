@@ -7,12 +7,20 @@ Each harness reads the same `SKILL.md` files.
 
 | Skill | Purpose |
 | --- | --- |
-| `pick-up-issue` | Take a Jira or GitHub issue from reading to an open PR. |
-| `create-pr` | Open a PR whose description explains intent, follows the repo template, and links the issue. |
+| `pick-up-issue` | Read and explain an Azure DevOps task, plan, and develop locally on a user-prepared branch; also supports Jira and GitHub. |
+| `create-pr` | Open an Azure Repos or GitHub PR whose description explains intent, follows the repo template, and links the work item or issue. |
 | `anti-surrender` | Check human understanding before code changes and before handoff: light by default, deeper on risk or novelty. |
 | `explain-from-basics` | Explain a ticket, system, or concept from first principles: define each term before using it, fit one screen. Used in brief mode by `anti-surrender`. |
 
 `agents/openai.yaml` files hold Codex UI metadata. Other harnesses ignore them.
+
+For Azure DevOps, use available Azure tools or Azure CLI with the `azure-devops`
+extension and existing authenticated access. `pick-up-issue` verifies the
+organization, project, and repository, but reads the tracker without changing
+assignment, status, comments, working time, or task contents. It asks the user
+to prepare a branch from `develop`, then explains, plans, and develops locally.
+It does not create branches, stage changes, commit, push, or open PRs.
+`create-pr` remains a separate skill for explicit PR requests.
 
 Install with the [`skills` CLI](https://github.com/vercel-labs/skills).
 It puts one copy in `~/.agents/skills/` (Codex reads it there) and symlinks it for Claude Code:
